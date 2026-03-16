@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# VS Code
+.vscode/
+
+# Virtual environments
+.env
+venv/
+.env/
+env/
+
+# Logs / DB / misc
+*.log
+*.sqlite3
+*.db
+
+# OS junk files
+.DS_Store
+Thumbs.db
